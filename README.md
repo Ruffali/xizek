@@ -1,7 +1,10 @@
 # Şahdağa iki xizək dəsti
 
-İkinci əl xizək, ayaqqabı və geyim seçimi: ölçülər, kombinasiyalar, qiymətlər.
+İki nəfər üçün ikinci əl xizək, ayaqqabı və geyim: qiyməti, təzəsinin qiyməti, hansı ayda almaq, dərəcə və terminlərin izahı, çarxlı (BOA) ayaqqabılar, ölçülər və Bakıya qədər xərc.
 
-https://ruffali.github.io/xizek/
+Canlı: https://ruffali.github.io/xizek/
 
-Məhsul fotoları mağazaların öz səhifələrindən açılır. Səhnə şəkilləri və açılış videosu [Şahdağ 3D](https://ruffali.github.io/sahdag-3d/) oyunundandır.
+- `index.html` səhifə, `stil.css` görünüş
+- `mal.js` mallar və qiymətlər (30 dekabr 2026)
+- `kod.js` hesablama və siyahılar
+- `sekil/` Şahdağ fotoları: Marco Monelli, Wikimedia Commons, CC BY-SA 3.0, kəsilib və sıxılıb
